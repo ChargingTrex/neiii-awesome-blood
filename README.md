@@ -22,7 +22,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/context-dot-dev/blood-browser"><img src="https://github.com/context-dot-dev.png?size=128" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/context-dot-dev/blood-browser"><b>blood-browser</b></a><br>
-<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="2.8k stars"> <b>2.8k</b><br>
+<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="2.9k stars"> <b>2.9k</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-browser.png?v=8e0752d9fabf" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.8</code> today</sub><br>
 <sub>A headless browser for scraping and automation that outputs HTML, Markdown and screenshots, and works with Playwright, Puppeteer, Selenium and MCP.</sub>
@@ -30,7 +30,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Heman10x-NGU/llama.blood"><img src="https://github.com/Heman10x-NGU.png?size=128" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/Heman10x-NGU/llama.blood"><b>llama.blood</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="199 stars"> <b>199</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="205 stars"> <b>205</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/llama-blood.png?v=2e93ac0c2910" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v1.0.0</code> today</sub><br>
 <sub>Runs GGUF language models on Apple Metal and NVIDIA CUDA, built for up to 16 local agents that share one long prompt.</sub>
@@ -299,7 +299,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/context-dot-dev/blood-browser"><img src="https://github.com/context-dot-dev.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/context-dot-dev/blood-browser"><b>blood-browser</b></a><br>
-<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="2.8k stars"> <b>2.8k</b><br>
+<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="2.9k stars"> <b>2.9k</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-browser.png?v=8e0752d9fabf" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.8</code> today</sub><br>
 <sub>A headless browser for scraping and automation that outputs HTML, Markdown and screenshots, and works with Playwright, Puppeteer, Selenium and MCP.</sub>
@@ -456,7 +456,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Heman10x-NGU/llama.blood"><img src="https://github.com/Heman10x-NGU.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Heman10x-NGU/llama.blood"><b>llama.blood</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="199 stars"> <b>199</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="205 stars"> <b>205</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/llama-blood.png?v=2e93ac0c2910" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v1.0.0</code> today</sub><br>
 <sub>Runs GGUF language models on Apple Metal and NVIDIA CUDA, built for up to 16 local agents that share one long prompt.</sub>
@@ -672,7 +672,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/adonm/vixen"><img src="https://raw.githubusercontent.com/adonm/vixen/HEAD/assets/vixen.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/adonm/vixen"><b>Vixen</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="5 stars"> <b>5</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/vixen.png?v=6a1bd1d06081" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/vixen.png?v=b172d494a103" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.9.0</code> 3d ago</sub><br>
 <sub>An experimental web browser for reading, with its own HTML, CSS and JavaScript engines.</sub>
 </td>
@@ -847,7 +847,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/nathanqueme/santa-vs-everybody"><img src="https://github.com/nathanqueme.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/nathanqueme/santa-vs-everybody"><b>Santa vs Everybody</b></a><br>
-<img src="assets/drops/drop-dried.png" height="44" align="middle" alt="1 star"> <b>1</b><br>
+<img src="assets/drops/drop-dried.png" height="44" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/santa-vs-everybody.png?v=3c1716610cd3" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A 3D boxing game where Santa fights elves, a reindeer and two kids, compiled to WebAssembly and playable at santa-vs-everybody.vercel.app.</sub>
 </td>
@@ -946,7 +946,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Joseluk/bgpu"><img src="https://raw.githubusercontent.com/Joseluk/bgpu/HEAD/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Joseluk/bgpu"><b>bgpu</b></a><br>
-<img src="assets/drops/drop-dark.png" height="44" align="middle" alt="51 stars"> <b>51</b><br>
+<img src="assets/drops/drop-dark.png" height="44" align="middle" alt="52 stars"> <b>52</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bgpu.png?v=73c332a13cb3" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.3</code> today</sub><br>
 <sub>A port of wgpu that draws with Vulkan, Direct3D 12, Metal and OpenGL. Its API may still change.</sub>
@@ -956,9 +956,9 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/erkamyaman/blood-native"><img src="https://raw.githubusercontent.com/erkamyaman/blood-native/HEAD/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/erkamyaman/blood-native"><b>Blood Native</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="393 stars"> <b>393</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="394 stars"> <b>394</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-native.png?v=0dbe731d0c1e" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.1</code> 2d ago</sub><br>
+<sub><code>v0.2.2</code> today</sub><br>
 <sub>An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native&#x27;s renderer, and Expo runs and builds the app.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -1174,7 +1174,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/adonm/blood-web"><img src="https://github.com/adonm.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/adonm/blood-web"><b>blood-web</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="1 star"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-web.png?v=85884aa03fb1" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-web.png?v=7a016bcfe66f" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.9.0</code> 3d ago</sub><br>
 <sub>The browser engine behind Vixen as ten packages: HTML, CSS, layout, painting, JavaScript, storage and an embeddable headless browser.</sub>
 </td>
@@ -1238,7 +1238,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/snkh0111/BloodModel"><img src="https://github.com/snkh0111.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/snkh0111/BloodModel"><b>BloodModel</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bloodmodel.png?v=d79905ba4673" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bloodmodel.png?v=df6e8e2862c4" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.2.0</code> today</sub><br>
 <sub>Ranks options scored on several criteria, using entropy weighting and TOPSIS.</sub>
 </td>
@@ -1305,8 +1305,8 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/dallas-ng/bsoup"><img src="https://github.com/dallas-ng.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/dallas-ng/bsoup"><b>bsoup</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bsoup.png?v=9cbed3c839a2" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.3.0</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bsoup.png?v=deefc86aeea2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.3.1</code> today</sub><br>
 <sub>A port of Python&#x27;s Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -1499,7 +1499,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/jmeyers35/temporal-blood"><img src="https://github.com/jmeyers35.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/jmeyers35/temporal-blood"><b>temporal-blood</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/temporal-blood.png?v=9150142eed1e" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/temporal-blood.png?v=e43b661a709d" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>An experimental Temporal SDK: write workflows in Blood and connect directly over gRPC.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -1689,7 +1689,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/blood"><img src="assets/blood-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/blood"><b>Blood</b></a><br>
-<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="15.1k stars"> <b>15.1k</b><br>
+<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="15.2k stars"> <b>15.2k</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood.png?v=01f17b9cefea" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.0.25</code> today</sub><br>
 <sub>The official repository: the self-hosting compiler, standard library, first-party packages and apps, and the issue tracker.</sub>
