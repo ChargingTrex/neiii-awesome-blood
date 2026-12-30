@@ -37,6 +37,20 @@
       "description": "A parallel, drop-in replacement for fd that honours .gitignore, .ignore and .fdignore and supports fd's file types, filters and exec."
     },
     {
+      "name": "bffmpeg",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ChargingTrex/bffmpeg",
+      "description": "A pure-Blood, zero-FFI FFmpeg subset for WAV/PCM (8/16/24-bit int and 32-bit float), ISO BMFF/MP4 probing and PCM muxing, image frame filtering, and probe --json."
+    },
+    {
+      "name": "bgzip",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ChargingTrex/bgzip",
+      "description": "A pure-Blood, zero-FFI RFC 1952 gzip and RFC 1951 DEFLATE/INFLATE library and drop-in CLI with slice-by-4 CRC-32, 9-bit Huffman lookup, and GNU gzip interoperability."
+    },
+    {
       "name": "bgrep",
       "category": "Programs",
       "subcategory": "Command Line",
