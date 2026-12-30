@@ -1295,6 +1295,12 @@
       "description": "Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace with preview and file filters. Auto mode prefers bgrep."
     },
     {
+      "name": "fast-anything-blood",
+      "category": "Tooling",
+      "url": "https://github.com/ChargingTrex/fast-anything-blood",
+      "description": "Agent skill and zero-dependency interleaved benchmark harness for profiling Blood 0.0.26 workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules."
+    },
+    {
       "name": "paint2blood",
       "category": "Tooling",
       "url": "https://github.com/haalp/paint2blood",
